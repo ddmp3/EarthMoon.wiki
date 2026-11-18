@@ -8,6 +8,7 @@
 - [Mars data: what can be profiled now](data-mars)
 - [Lunar data catalogue](data-moon-table)
 - [Lunar data: what can be profiled now](data-moon)
+- [Planetary environment profiles (T20)](methods-profiles)
 - [Validation of the rankings](rankings)
 - [Reference check (2026-11-18)](references-check)
 - [Scientific audit of EarthMoon (methodology v1)](v2-SCIENTIFIC_AUDIT)
