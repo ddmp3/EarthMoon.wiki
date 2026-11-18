@@ -2,6 +2,8 @@
 
 - [EarthMoon wiki (source)](Home)
 - [Quality baseline (T01, 18 November 2026)](baseline)
+- [Earth data catalogue](data-earth-table)
+- [Earth data: what can be compared, masked or used to qualify](data-earth)
 - [Mars data catalogue](data-mars-table)
 - [Mars data: what can be profiled now](data-mars)
 - [Lunar data catalogue](data-moon-table)
