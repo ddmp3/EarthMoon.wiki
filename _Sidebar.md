@@ -11,6 +11,7 @@
 - [Parameters and redundancy (T21)](methods-parameters)
 - [Planetary environment profiles (T20)](methods-profiles)
 - [Terrain parameter redundancy (T21)](methods-redundancy)
+- [Spatial and statistical sampling (T22)](methods-sampling)
 - [Validation of the rankings](rankings)
 - [Reference check (2026-11-18)](references-check)
 - [Scientific audit of EarthMoon (methodology v1)](v2-SCIENTIFIC_AUDIT)
