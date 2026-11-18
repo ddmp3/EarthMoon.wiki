@@ -2,6 +2,7 @@
 
 - [EarthMoon wiki (source)](Home)
 - [Quality baseline (T01, 18 November 2026)](baseline)
+- [Data coverage review (T14, 18/11/2026)](data-coverage-review)
 - [Earth data catalogue](data-earth-table)
 - [Earth data: what can be compared, masked or used to qualify](data-earth)
 - [Mars data catalogue](data-mars-table)
@@ -16,6 +17,7 @@
 - [Spatial and statistical sampling (T22)](methods-sampling)
 - [Validation of the rankings](rankings)
 - [Reference check (2026-11-18)](references-check)
+- [Earth feature cube, topography (T40 run, 18/11/2026)](runs-earth-cube)
 - [Map interface specification (T26)](ui-map-spec)
 - [Scientific audit of EarthMoon (methodology v1)](v2-SCIENTIFIC_AUDIT)
 - [Limits, uncertainties and points needing human expertise](v2-SCIENTIFIC_LIMITATIONS)
