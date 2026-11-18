@@ -8,6 +8,7 @@
 - [Mars data: what can be profiled now](data-mars)
 - [Lunar data catalogue](data-moon-table)
 - [Lunar data: what can be profiled now](data-moon)
+- [Comparison methods benchmark (T23)](methods-comparison)
 - [Parameters and redundancy (T21)](methods-parameters)
 - [Planetary environment profiles (T20)](methods-profiles)
 - [Terrain parameter redundancy (T21)](methods-redundancy)
