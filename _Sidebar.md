@@ -9,6 +9,7 @@
 - [Lunar data catalogue](data-moon-table)
 - [Lunar data: what can be profiled now](data-moon)
 - [Validation of the rankings](rankings)
+- [Reference check (2026-11-18)](references-check)
 - [Scientific audit of EarthMoon (methodology v1)](v2-SCIENTIFIC_AUDIT)
 - [Limits, uncertainties and points needing human expertise](v2-SCIENTIFIC_LIMITATIONS)
 - [Scientific methodology](v2-SCIENTIFIC_METHODOLOGY)
