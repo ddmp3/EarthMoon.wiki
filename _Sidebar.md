@@ -18,6 +18,7 @@
 - [Validation of the rankings](rankings)
 - [Reference check (2026-11-18)](references-check)
 - [Earth feature cube, topography (T40 run, 18/11/2026)](runs-earth-cube)
+- [Lunar profiles (T41 run, 18/11/2026)](runs-moon-profiles)
 - [Map interface specification (T26)](ui-map-spec)
 - [Scientific audit of EarthMoon (methodology v1)](v2-SCIENTIFIC_AUDIT)
 - [Limits, uncertainties and points needing human expertise](v2-SCIENTIFIC_LIMITATIONS)
