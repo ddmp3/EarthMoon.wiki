@@ -17,6 +17,7 @@
 - [Spatial and statistical sampling (T22)](methods-sampling)
 - [Validation of the rankings](rankings)
 - [Reference check (2026-11-18)](references-check)
+- [Comparison engine on the pilot tiles (T42 run, 18/11/2026)](runs-compare-pilot)
 - [Earth feature cube, topography (T40 run, 18/11/2026)](runs-earth-cube)
 - [Lunar profiles (T41 run, 18/11/2026)](runs-moon-profiles)
 - [Map interface specification (T26)](ui-map-spec)
