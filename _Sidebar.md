@@ -16,6 +16,7 @@
 - [Parameters and redundancy (T21)](methods-parameters)
 - [Planetary environment profiles (T20)](methods-profiles)
 - [Terrain parameter redundancy (T21)](methods-redundancy)
+- [Refresh: sources watched, local recompute, provenance (T52, ADR-009)](methods-refresh)
 - [Spatial and statistical sampling (T22)](methods-sampling)
 - [Thermal, ice and aridity dimensions (T47, decision E18)](methods-thermal-hydric)
 - [Validation of the rankings](rankings)

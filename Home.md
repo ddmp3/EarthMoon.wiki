@@ -5,7 +5,7 @@ Long-form material that the short docs in `docs/` summarize: data inventories, m
 | Folder | Content | Written by |
 |---|---|---|
 | `data/` | Lunar ([moon.md](data-moon)), Martian ([mars.md](data-mars)) and Earth ([earth.md](data-earth)) data inventories; [coverage review](data-coverage-review) | T10, T11, T12, T14 |
-| `methods/` | Environment profiles ([profiles.md](methods-profiles)), [parameters](methods-parameters), [sampling](methods-sampling), [comparison](methods-comparison), [mapping](methods-mapping), sampling, comparison, mapping | T20 to T26 |
+| `methods/` | Environment profiles ([profiles.md](methods-profiles)), [parameters](methods-parameters), [sampling](methods-sampling), [comparison](methods-comparison), [mapping](methods-mapping), [refresh](methods-refresh) | T20 to T26 |
 | `runs/` | Reports of computation runs, with hashes and numbers: [earth cube](runs-earth-cube), [lunar profiles](runs-moon-profiles), [comparison pilot](runs-compare-pilot), [run-001](runs-run-001), [run-002](runs-run-002), [run-002 geology](runs-run-002-geology), [run-002 context](runs-run-002-context), [run-mars-001](runs-run-mars-001) | T40 onwards |
 | `ui/` | Interface specifications ([map-spec.md](ui-map-spec)) | T26 |
 | `v2/` | Full v2 scientific documents, unchanged | T02 |
