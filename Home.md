@@ -8,6 +8,7 @@ Long-form material that the short docs in `docs/` summarize: data inventories, m
 | `methods/` | Environment profiles ([profiles.md](methods-profiles)), [parameters](methods-parameters), [sampling](methods-sampling), [comparison](methods-comparison), [mapping](methods-mapping), [refresh](methods-refresh) | T20 to T26 |
 | `runs/` | Reports of computation runs, with hashes and numbers: [earth cube](runs-earth-cube), [lunar profiles](runs-moon-profiles), [comparison pilot](runs-compare-pilot), [run-001](runs-run-001), [run-002](runs-run-002), [run-002 geology](runs-run-002-geology), [run-002 context](runs-run-002-context), [run-mars-001](runs-run-mars-001) | T40 onwards |
 | `ui/` | Interface specifications ([map-spec.md](ui-map-spec)) | T26 |
+| `validation/` | The v3 evaluation grid with its evidence ([v3-grid](validation-v3-grid)) and the checks of every run ([checks-by-run](validation-checks-by-run)) | T49 |
 | `v2/` | Full v2 scientific documents, unchanged | T02 |
 | `baseline.md` | Quality baseline before v3 | T01 |
 | `rankings.md` | Latest rankings report of the running API (`tools/validation/rankings.py`) | v2 |

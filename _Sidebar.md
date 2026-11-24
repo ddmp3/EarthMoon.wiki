@@ -115,3 +115,5 @@
 - [Scientific methodology](v2-SCIENTIFIC_METHODOLOGY)
 - [Scientific roadmap](v2-SCIENTIFIC_ROADMAP)
 - [Scientific validation: protocol and before / after results](v2-SCIENTIFIC_VALIDATION)
+- [Validation checks by run (history, before T49)](validation-checks-by-run)
+- [v3 evaluation grid (T49, 24/11/2026)](validation-v3-grid)
