@@ -9,6 +9,7 @@
 - [Mars data: what can be profiled now](data-mars)
 - [Lunar data catalogue](data-moon-table)
 - [Lunar data: what can be profiled now](data-moon)
+- [Analog links and place names (T45c part 2, 24/11/2026)](methods-analog-links)
 - [Comparison methods benchmark (T23)](methods-comparison)
 - [Geology crosswalk: Earth lithology against lunar environments (T46, decision E17)](methods-geology-crosswalk)
 - [Mapping methodology (T26)](methods-mapping)
