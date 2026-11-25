@@ -11,6 +11,7 @@
 - [Lunar data: what can be profiled now](data-moon)
 - [Analog links and place names (T45c part 2, 24/11/2026)](methods-analog-links)
 - [Comparison methods benchmark (T23)](methods-comparison)
+- [How sites are selected: multi-criteria, by use (T54, 25/11/2026)](methods-criteria)
 - [Geology crosswalk: Earth lithology against lunar environments (T46, decision E17)](methods-geology-crosswalk)
 - [Mapping methodology (T26)](methods-mapping)
 - [Mars, first phase (T48, decisions E19 and E20)](methods-mars)
